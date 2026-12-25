@@ -1,0 +1,20 @@
+@font-face{font-family:Caslon;src:url(fonts/caslon-display.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Jost;src:url(fonts/jost.woff2) format("woff2");font-weight:400 600;font-display:swap}
+:root{--verde:#26402B;--luz:#5B7333;--madera:#4A2812;--papel:#FBF8EF;--rojo:#8A2A22;--cafe:#5A3010;--tinta:#2E1608;--dorado:#D0A878;--serif:Caslon,"Libre Caslon Display",Georgia,serif;--sans:Jost,"Century Gothic",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:rgb(138 42 34/.18);accent-color:var(--rojo);caret-color:var(--rojo);scrollbar-color:var(--cafe) var(--papel)}
+body{font:400 1.0625rem/1.5 var(--sans);color:var(--tinta);background:var(--papel)}
+a{color:inherit;text-underline-offset:.2em}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--tinta);outline-offset:3px}
+::selection{background:var(--rojo);color:var(--papel)}
+html[lang=es] [data-l=en],html[lang=en] [data-l=es]{display:none}
+.aviso{background:var(--tinta);color:var(--papel);font-size:.875rem;line-height:1.3;padding:.5rem 1rem;text-align:center}
+.saltar{position:absolute;z-index:20;left:.5rem;top:.5rem;padding:.75rem 1.25rem;background:var(--papel);color:var(--tinta);font-weight:500;transform:translateY(-200%)}
+.saltar:focus{transform:none}
+main:focus{outline:none}
+.idioma{display:flex}
+.idioma button{background:none;border:0;min-width:44px;min-height:44px;cursor:pointer;font-weight:500}
+.idioma button[aria-pressed=true]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.35em}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+[hidden]{display:none!important}

@@ -1,0 +1,800 @@
+{
+  "negocio": "Retrato Café",
+  "ciudad": "La Paz",
+  "moneda": "BOB",
+  "version": "Menú LP v2.5",
+  "consultado": "2026-12-23",
+  "fuente": "https://drive.google.com/file/d/1S-BPsX7GHaI4a9vIYYGYJ9Rxvx5-IYmF",
+  "aviso": "Precios por confirmar con el café. Descripciones resumidas, no literales.",
+  "metodos": [
+    "Chemex",
+    "V60",
+    "Aeropress",
+    "Sifón japonés",
+    "French Press",
+    "Espresso"
+  ],
+  "secciones": [
+    {
+      "grupo": "Bebidas calientes",
+      "nombre": "Presurizados",
+      "nota": "simple/doble",
+      "items": [
+        {
+          "nombre": "Espresso",
+          "precios": {
+            "simple": 13,
+            "doble": 15
+          },
+          "descripcion": "Corto e intenso"
+        },
+        {
+          "nombre": "Americano",
+          "precios": {
+            "simple": 16,
+            "doble": 18
+          },
+          "descripcion": "Espresso con agua"
+        },
+        {
+          "nombre": "Aerocano",
+          "precios": {
+            "simple": 16,
+            "doble": 18
+          },
+          "descripcion": "Espresso, agua y hielo"
+        },
+        {
+          "nombre": "Cappuccino",
+          "precios": {
+            "simple": 19,
+            "doble": 23
+          },
+          "descripcion": "Espresso y leche en equilibrio"
+        },
+        {
+          "nombre": "Flat White",
+          "precios": {
+            "doble": 23
+          },
+          "descripcion": "Doble ristretto con leche texturizada"
+        },
+        {
+          "nombre": "Latte tradicional",
+          "precios": {
+            "simple": 23,
+            "doble": 26
+          },
+          "descripcion": "Ligero y dulce"
+        },
+        {
+          "nombre": "Latte con esencia",
+          "precios": {
+            "simple": 23,
+            "doble": 26
+          },
+          "descripcion": "Esencias según disponibilidad"
+        },
+        {
+          "nombre": "Caramel Macchiato",
+          "precios": {
+            "simple": 26,
+            "doble": 31
+          },
+          "descripcion": "Caramelo, vainilla y leche texturizada"
+        },
+        {
+          "nombre": "Mocaccino",
+          "precios": {
+            "simple": 25,
+            "doble": 29
+          },
+          "descripcion": "Café y chocolate amargo"
+        },
+        {
+          "nombre": "Café con leche",
+          "precios": {
+            "simple": 19,
+            "doble": 23
+          },
+          "descripcion": "Espresso con leche caliente"
+        },
+        {
+          "nombre": "Café bombón",
+          "precios": {
+            "unico": 26
+          },
+          "descripcion": "Para quien lo prefiere muy dulce"
+        }
+      ]
+    },
+    {
+      "grupo": "Bebidas calientes",
+      "nombre": "Extras",
+      "nota": "",
+      "items": [
+        {
+          "nombre": "Crema batida",
+          "precios": {
+            "unico": 9
+          }
+        },
+        {
+          "nombre": "Esencia",
+          "precios": {
+            "unico": 5
+          },
+          "descripcion": "Según disponibilidad"
+        },
+        {
+          "nombre": "Leche de coco",
+          "precios": {
+            "unico": 8
+          }
+        }
+      ]
+    },
+    {
+      "grupo": "Bebidas calientes",
+      "nombre": "Bebidas con leche",
+      "nota": "simple/doble",
+      "items": [
+        {
+          "nombre": "Chocolate con leche",
+          "precios": {
+            "simple": 23,
+            "doble": 27
+          },
+          "descripcion": "O chocolate amargo"
+        },
+        {
+          "nombre": "Submarino",
+          "precios": {
+            "unico": 29
+          },
+          "descripcion": "Tradicional, menta o matcha"
+        },
+        {
+          "nombre": "Té chai latte",
+          "precios": {
+            "simple": 24,
+            "doble": 28
+          },
+          "descripcion": "Té negro con leche texturizada"
+        },
+        {
+          "nombre": "Equilibrio",
+          "precios": {
+            "unico": 29
+          },
+          "descripcion": "Cúrcuma y wilkaparu"
+        },
+        {
+          "nombre": "Calma Calmita",
+          "precios": {
+            "unico": 29
+          },
+          "descripcion": "Jazmín y flor de olvido"
+        },
+        {
+          "nombre": "Blue Ashwagandha",
+          "precios": {
+            "unico": 29
+          },
+          "descripcion": "Ashwagandha y horchata de coco"
+        },
+        {
+          "nombre": "Matcha",
+          "precios": {
+            "unico": 29
+          }
+        }
+      ]
+    },
+    {
+      "grupo": "Bebidas calientes",
+      "nombre": "Infusiones",
+      "nota": "",
+      "items": [
+        {
+          "nombre": "Sultana",
+          "precios": {
+            "unico": 16
+          }
+        },
+        {
+          "nombre": "Jazmín",
+          "precios": {
+            "unico": 25
+          }
+        },
+        {
+          "nombre": "Té verde",
+          "precios": {
+            "unico": 16
+          }
+        },
+        {
+          "nombre": "Rooibos Lemon",
+          "precios": {
+            "unico": 25
+          },
+          "descripcion": "Té rojo con limón, vainilla y coco"
+        },
+        {
+          "nombre": "Hot Cinnamon",
+          "precios": {
+            "unico": 25
+          },
+          "descripcion": "Té negro con tres canelas"
+        },
+        {
+          "nombre": "Red Berries Tea",
+          "precios": {
+            "unico": 28
+          },
+          "descripcion": "Flor de jamaica y frutos rojos"
+        },
+        {
+          "nombre": "Mates",
+          "precios": {
+            "unico": 16
+          },
+          "descripcion": "Según disponibilidad"
+        }
+      ]
+    },
+    {
+      "grupo": "Bebidas frías",
+      "nombre": "Bebidas frías",
+      "nota": "",
+      "items": [
+        {
+          "nombre": "Affogato",
+          "precios": {
+            "unico": 28
+          },
+          "descripcion": "Helado de crema americana con espresso"
+        },
+        {
+          "nombre": "Latte frío de café",
+          "precios": {
+            "unico": 26
+          },
+          "descripcion": "Con el blend de la casa"
+        },
+        {
+          "nombre": "Té frío",
+          "precios": {
+            "unico": 20
+          },
+          "descripcion": "Naranja y almíbar"
+        },
+        {
+          "nombre": "Sodas artesanales",
+          "precios": {
+            "unico": 20
+          }
+        },
+        {
+          "nombre": "Kombucha",
+          "precios": {
+            "unico": 25
+          }
+        },
+        {
+          "nombre": "Coca-Cola",
+          "precios": {
+            "unico": 14
+          }
+        },
+        {
+          "nombre": "Agua con o sin gas",
+          "precios": {
+            "unico": 13
+          }
+        }
+      ]
+    },
+    {
+      "grupo": "Bebidas frías",
+      "nombre": "Frapeados",
+      "nota": "",
+      "items": [
+        {
+          "nombre": "Frapeado de fruta",
+          "precios": {
+            "unico": 25
+          },
+          "descripcion": "Una fruta de temporada"
+        },
+        {
+          "nombre": "Frapeado de café",
+          "precios": {
+            "unico": 26
+          },
+          "descripcion": "Espresso, leche y crema de sifón"
+        },
+        {
+          "nombre": "Frapeado Clandestino",
+          "precios": {
+            "unico": 33
+          },
+          "descripcion": "Cerveza, leche y crema de sifón"
+        },
+        {
+          "nombre": "Frapeado de Oreo",
+          "precios": {
+            "unico": 33
+          },
+          "descripcion": "Oreo, leche y crema de sifón"
+        }
+      ]
+    },
+    {
+      "grupo": "Bebidas frías",
+      "nombre": "Jugos",
+      "nota": "",
+      "items": [
+        {
+          "nombre": "Jugo con agua",
+          "precios": {
+            "unico": 18
+          }
+        },
+        {
+          "nombre": "Jugo con leche",
+          "precios": {
+            "unico": 22
+          }
+        },
+        {
+          "nombre": "Jugo Pasión",
+          "precios": {
+            "unico": 25
+          }
+        }
+      ]
+    },
+    {
+      "grupo": "Comida",
+      "nombre": "Antojitos dulces",
+      "nota": "",
+      "items": [
+        {
+          "nombre": "Brownie con helado",
+          "precios": {
+            "unico": 27
+          }
+        },
+        {
+          "nombre": "Torta tres leches",
+          "precios": {
+            "unico": 29
+          }
+        },
+        {
+          "nombre": "Cheesecake",
+          "precios": {
+            "unico": 29
+          }
+        },
+        {
+          "nombre": "Torta de temporada",
+          "precios": {
+            "unico": 29
+          }
+        },
+        {
+          "nombre": "Tiramisú",
+          "precios": {
+            "unico": 29
+          }
+        },
+        {
+          "nombre": "Panqueques",
+          "precios": {
+            "unico": 26
+          },
+          "descripcion": "Porción de helado: + Bs 7"
+        },
+        {
+          "nombre": "Crepes de frutas",
+          "precios": {
+            "unico": 31
+          },
+          "descripcion": "Dulce o salado"
+        },
+        {
+          "nombre": "Waffles",
+          "precios": {
+            "unico": 31
+          },
+          "descripcion": "Dulce o salado"
+        },
+        {
+          "nombre": "Cinnabon Roll",
+          "precios": {
+            "unico": 18
+          },
+          "descripcion": "Rollo de canela"
+        },
+        {
+          "nombre": "Alfajores",
+          "precios": {
+            "unico": 10
+          }
+        },
+        {
+          "nombre": "Galletas",
+          "precios": {
+            "unico": 10
+          }
+        },
+        {
+          "nombre": "Tartaletas de temporada",
+          "precios": {
+            "unico": 22
+          }
+        },
+        {
+          "nombre": "Empanadas horneadas de queso",
+          "precios": {
+            "unico": 12
+          }
+        }
+      ]
+    },
+    {
+      "grupo": "Comida",
+      "nombre": "Empanadas fritas",
+      "nota": "3 unidades por porción",
+      "items": [
+        {
+          "nombre": "Empanadas de queso",
+          "precios": {
+            "unico": 21
+          },
+          "descripcion": "Queso San Javier"
+        },
+        {
+          "nombre": "Empanadas de jamón con queso",
+          "precios": {
+            "unico": 23
+          },
+          "descripcion": "Queso San Javier"
+        },
+        {
+          "nombre": "Empanadas de pollo",
+          "precios": {
+            "unico": 29
+          },
+          "descripcion": "Pollo al chimichurri"
+        },
+        {
+          "nombre": "Empanadas capresse",
+          "precios": {
+            "unico": 23
+          },
+          "descripcion": "Albahaca, queso y tomate"
+        },
+        {
+          "nombre": "Empanadas de charque",
+          "precios": {
+            "unico": 29
+          },
+          "descripcion": "Charque y queso San Javier"
+        }
+      ]
+    },
+    {
+      "grupo": "Comida",
+      "nombre": "Pizzas",
+      "nota": "",
+      "items": [
+        {
+          "nombre": "Pizza Andino",
+          "precios": {
+            "unico": 39
+          },
+          "descripcion": "Charque, salsa de tomate y queso"
+        },
+        {
+          "nombre": "Pizza Retrato",
+          "precios": {
+            "unico": 39
+          },
+          "descripcion": "Albahaca, queso, jamón y tomate deshidratado"
+        },
+        {
+          "nombre": "Pizza Hawaiana",
+          "precios": {
+            "unico": 39
+          },
+          "descripcion": "Piña, jamón y mozzarella"
+        }
+      ]
+    },
+    {
+      "grupo": "Comida",
+      "nombre": "Omelets",
+      "nota": "Pan de Laja: + Bs 3",
+      "items": [
+        {
+          "nombre": "Omelet de jamón y queso",
+          "precios": {
+            "unico": 28
+          }
+        },
+        {
+          "nombre": "Omelet de verduras",
+          "precios": {
+            "unico": 25
+          }
+        },
+        {
+          "nombre": "Omelet mixto",
+          "precios": {
+            "unico": 31
+          }
+        }
+      ]
+    },
+    {
+      "grupo": "Comida",
+      "nombre": "Paninos",
+      "nota": "En pan de Laja grillado",
+      "items": [
+        {
+          "nombre": "Panino de pollo",
+          "precios": {
+            "unico": 33
+          },
+          "descripcion": "Pollo al chimichurri, tomate, queso y lechuga"
+        },
+        {
+          "nombre": "Panino Muffuleta",
+          "precios": {
+            "unico": 27
+          },
+          "descripcion": "Jamón, queso, lechugas y tomate"
+        },
+        {
+          "nombre": "Panino de huevo",
+          "precios": {
+            "unico": 29
+          },
+          "descripcion": "Huevo revuelto, tocino, tomate y queso"
+        },
+        {
+          "nombre": "Panino de lomito",
+          "precios": {
+            "unico": 37
+          },
+          "descripcion": "Lomito, salsa chorrellana y huevo frito"
+        },
+        {
+          "nombre": "Panino napolitano",
+          "precios": {
+            "unico": 38
+          },
+          "descripcion": "Milanesa napolitana, lechuga y tomate"
+        },
+        {
+          "nombre": "Panino capresse",
+          "precios": {
+            "unico": 27
+          },
+          "descripcion": "Pesto casero, queso, lechuga y tomate"
+        },
+        {
+          "nombre": "Panino de palta",
+          "precios": {
+            "unico": 29
+          },
+          "descripcion": "Palta, tomate confitado y queso"
+        }
+      ]
+    },
+    {
+      "grupo": "Comida",
+      "nombre": "Piqueos",
+      "nota": "",
+      "items": [
+        {
+          "nombre": "Hamburguesa Sra. Darcy",
+          "precios": {
+            "unico": 47
+          },
+          "descripcion": "120 g de carne, tomate deshidratado, lechuga y queso"
+        },
+        {
+          "nombre": "Salchipapa",
+          "precios": {
+            "unico": 33
+          }
+        },
+        {
+          "nombre": "Porción de papas",
+          "precios": {
+            "unico": 22
+          }
+        },
+        {
+          "nombre": "Papas a la Diabla",
+          "precios": {
+            "unico": 37
+          },
+          "descripcion": "Picantes"
+        },
+        {
+          "nombre": "El Nacho de Retrato",
+          "precios": {
+            "unico": 42
+          },
+          "descripcion": "Guacamole y salsa de queso"
+        },
+        {
+          "nombre": "Tabla de milanesa",
+          "precios": {
+            "unico": 60
+          },
+          "descripcion": "Milanesa napolitana, salchicha y papas"
+        }
+      ]
+    },
+    {
+      "grupo": "Café de especialidad",
+      "nombre": "Granos",
+      "nota": "taza/bolsa",
+      "items": [
+        {
+          "nombre": "House Blend",
+          "precios": {
+            "taza": 25,
+            "bolsa": 80
+          },
+          "descripcion": "Dulce, acidez equilibrada"
+        },
+        {
+          "nombre": "Hojarasca",
+          "precios": {
+            "taza": 25,
+            "bolsa": 80
+          },
+          "descripcion": "Blend de frutos jugosos"
+        },
+        {
+          "nombre": "Típica",
+          "precios": {
+            "taza": 25,
+            "bolsa": 80
+          },
+          "descripcion": "Jazmín y chancaca"
+        },
+        {
+          "nombre": "Caracol",
+          "precios": {
+            "taza": 30,
+            "bolsa": 100
+          },
+          "descripcion": "Chocolate oscuro"
+        },
+        {
+          "nombre": "Ñatita",
+          "precios": {
+            "taza": 35,
+            "bolsa": 130
+          },
+          "descripcion": "Caramelo y frutos rojos"
+        },
+        {
+          "nombre": "Java",
+          "precios": {
+            "taza": 40,
+            "bolsa": 130
+          },
+          "descripcion": "Rosas y jazmín"
+        },
+        {
+          "nombre": "Gesha",
+          "precios": {
+            "taza": 50,
+            "bolsa": 250
+          },
+          "descripcion": "Floral, frutos jugosos"
+        },
+        {
+          "nombre": "Miel",
+          "precios": {
+            "taza": 50,
+            "bolsa": 250
+          },
+          "descripcion": "Variedades catuaí y típica"
+        },
+        {
+          "nombre": "Natural",
+          "precios": {
+            "taza": 50,
+            "bolsa": 250
+          },
+          "descripcion": "Variedad caturra"
+        }
+      ]
+    },
+    {
+      "grupo": "Con alcohol",
+      "nombre": "Calderitas de la abuela",
+      "nota": "",
+      "items": [
+        {
+          "nombre": "Caldera de Té con Té",
+          "precios": {
+            "unico": 88
+          },
+          "descripcion": "Sultana, singani y cítricos"
+        },
+        {
+          "nombre": "Caldera Viscarra",
+          "precios": {
+            "unico": 83
+          },
+          "descripcion": "Singani, oporto y cítricos"
+        }
+      ]
+    },
+    {
+      "grupo": "Con alcohol",
+      "nombre": "Cocteles",
+      "nota": "",
+      "items": [
+        {
+          "nombre": "Draquecito",
+          "precios": {
+            "unico": 36
+          },
+          "descripcion": "Mojito al estilo cubano"
+        },
+        {
+          "nombre": "Caipirinha",
+          "precios": {
+            "unico": 36
+          },
+          "descripcion": "Cachaza y limón"
+        },
+        {
+          "nombre": "Té con Té",
+          "precios": {
+            "unico": 36
+          },
+          "descripcion": "Sultana infusionada"
+        },
+        {
+          "nombre": "Coffee Gin Tonic",
+          "precios": {
+            "unico": 36
+          }
+        },
+        {
+          "nombre": "Irish Coffee",
+          "precios": {
+            "unico": 36
+          }
+        }
+      ]
+    },
+    {
+      "grupo": "Con alcohol",
+      "nombre": "Cerveza",
+      "nota": "",
+      "items": [
+        {
+          "nombre": "Cerveza artesanal",
+          "precios": {
+            "unico": 30
+          }
+        }
+      ]
+    }
+  ]
+}

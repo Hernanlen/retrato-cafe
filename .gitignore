@@ -1,0 +1,8 @@
+# Skills de terceros (124 MB); skills-lock.json guarda de dónde salen
+.claude/
+.playwright-cli/
+node_modules/
+.env*
+!.env.example
+*.log
+.DS_Store
